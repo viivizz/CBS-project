@@ -40,7 +40,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'notes',
     #Fix 4:
-    'axes',
+    #'axes',
 ]
 
 MIDDLEWARE = [
@@ -50,7 +50,7 @@ MIDDLEWARE = [
     'django.middleware.csrf.CsrfViewMiddleware',
     'django.contrib.auth.middleware.AuthenticationMiddleware',
     #Fix 4:
-    'axes.middleware.AxesMiddleware',
+    #'axes.middleware.AxesMiddleware',
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
@@ -136,13 +136,13 @@ MAILERS = {
 # No login attempt limiting
 
 # Fix 4:
-AUTHENTICATION_BACKENDS = [
-    'axes.backends.AxesStandaloneBackend',
-    'django.contrib.auth.backends.ModelBackend',
-]
+#AUTHENTICATION_BACKENDS = [
+    #'axes.backends.AxesStandaloneBackend',
+    #'django.contrib.auth.backends.ModelBackend',
+#]
 
-AXES_FAILURE_LIMIT = 5
-AXES_COOLOFF_TIME = 1
+#AXES_FAILURE_LIMIT = 5
+#AXES_COOLOFF_TIME = 1
 
 LOGIN_URL = "/login/"
 LOGIN_REDIRECT_URL = "/"
