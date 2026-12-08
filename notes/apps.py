@@ -6,7 +6,7 @@ class NotesConfig(AppConfig):
 
     def ready(self):
         #Vulnerable 5:
-        #pass
+        pass
         
         #Fix 5: 
-        import notes.signals    
+        #import notes.signals    
